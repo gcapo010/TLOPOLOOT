@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+logs/*.log
+logs/*.log.*
+logs/screenshots/
+logs/farm_stats.json
+logs/legendary_drops.txt
+vision/models/*.pt
+vision/templates/*.png
+!vision/templates/.gitkeep
+!vision/models/.gitkeep
